@@ -1,0 +1,53 @@
+.contact-card {
+  width: 100%;
+  max-width: 1200px;         /* form won’t go beyond 1200px */
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background: #fff;
+  padding: 40px 60px;
+}
+
+
+.contact-form {
+  width: 100% !important;     /* force full width */
+  max-width: 100% !important; /* prevent narrow column */
+  
+}
+
+.contact-form .ant-form-item {
+  
+  width: 100%;
+}
+
+.contact-form .ant-input,
+.contact-form .ant-select-selector,
+.contact-form .ant-picker,
+.contact-form textarea {
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.form-title {
+  text-align: center;
+  color: gray;
+  font-size: 20px;
+  font-weight: 500;
+}
+.form-page {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: flex-start;   /* align to top with some margin */
+  background: #f4f6f9;
+  padding: 40px 20px;        /* <-- space inside window edges */
+}
+

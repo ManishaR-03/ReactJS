@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "React JS",
+    "description": "Complete React components and state management",
+    "completed": false,
+    "assigned": "Alice",
+    "dueDate": "2025-09-20"
+  },
+  {
+    "id": 2,
+    "title": "Data Science",
+    "description": "Design UI mockups for the new dashboard",
+    "completed": true,
+    "assigned": "Bob",
+    "dueDate": "2025-09-18"
+  },
+  {
+    "id": 3,
+    "title": "Intro to Programming",
+    "description": "Prepare slides for the intro session",
+    "completed": false,
+    "assigned": "Charlie",
+    "dueDate": "2025-09-17"
+  },
+  {
+    "id": 4,
+    "title": "React JS",
+    "description": "Refactor React code for performance improvements",
+    "completed": true,
+    "assigned": "Diana",
+    "dueDate": "2025-09-19"
+  },
+  {
+    "id": 5,
+    "title": "Data Science",
+    "description": "Update UI components with Ant Design styles",
+    "completed": false,
+    "assigned": "Ethan",
+    "dueDate": "2025-09-22"
+  },
+  {
+    "id": 6,
+    "title": "React JS",
+    "description": "Add prop-types validation to all components",
+    "completed": false,
+    "assigned": "Alice",
+    "dueDate": "2025-09-21"
+  },
+  {
+    "id": 7,
+    "title": "Intro to Programming",
+    "description": "Write exercises for loops and conditionals",
+    "completed": true,
+    "assigned": "Bob",
+    "dueDate": "2025-09-16"
+  },
+  {
+    "id": 8,
+    "title": "Data Science",
+    "description": "Redesign login page with responsive layout",
+    "completed": false,
+    "assigned": "Charlie",
+    "dueDate": "2025-09-25"
+  },
+  {
+    "id": 9,
+    "title": "React JS",
+    "description": "Implement Context API for theme switching",
+    "completed": true,
+    "assigned": "Diana",
+    "dueDate": "2025-09-15"
+  },
+  {
+    "id": 10,
+    "title": "Data Science",
+    "description": "Review and polish typography styles",
+    "completed": false,
+    "assigned": "Ethan",
+    "dueDate": "2025-09-24"
+  },
+  {
+    "id": 11,
+    "title": "Intro to Programming",
+    "description": "Explain data types and variables in detail",
+    "completed": false,
+    "assigned": "Alice",
+    "dueDate": "2025-09-19"
+  },
+  {
+    "id": 12,
+    "title": "React JS",
+    "description": "Implement lazy loading for components",
+    "completed": true,
+    "assigned": "Bob",
+    "dueDate": "2025-09-18"
+  },
+  {
+    "id": 13,
+    "title": "Data Science",
+    "description": "Add dark mode support to dashboard",
+    "completed": false,
+    "assigned": "Charlie",
+    "dueDate": "2025-09-23"
+  },
+  {
+    "id": 14,
+    "title": "React JS",
+    "description": "Optimize rendering with React.memo",
+    "completed": false,
+    "assigned": "Diana",
+    "dueDate": "2025-09-21"
+  },
+  {
+    "id": 15,
+    "title": "Intro to Programming",
+    "description": "Add examples of functions and methods",
+    "completed": true,
+    "assigned": "Ethan",
+    "dueDate": "2025-09-15"
+  },
+  {
+    "id": 16,
+    "title": "Data Science",
+    "description": "Improve accessibility for forms",
+    "completed": false,
+    "assigned": "Alice",
+    "dueDate": "2025-09-26"
+  },
+  {
+    "id": 17,
+    "title": "React JS",
+    "description": "Replace class components with hooks",
+    "completed": true,
+    "assigned": "Bob",
+    "dueDate": "2025-09-16"
+  },
+  {
+    "id": 18,
+    "title": "Intro to Programming",
+    "description": "Create examples for arrays and lists",
+    "completed": false,
+    "assigned": "Charlie",
+    "dueDate": "2025-09-22"
+  },
+  {
+    "id": 19,
+    "title": "Data Science",
+    "description": "Enhance navigation bar with animations",
+    "completed": true,
+    "assigned": "Diana",
+    "dueDate": "2025-09-14"
+  },
+  {
+    "id": 20,
+    "title": "React JS",
+    "description": "Integrate Redux for state management",
+    "completed": false,
+    "assigned": "Ethan",
+    "dueDate": "2025-09-27"
+  },
+  {
+    "id": 21,
+    "title": "Data Science",
+    "description": "Improve button styles and spacing",
+    "completed": false,
+    "assigned": "Alice",
+    "dueDate": "2025-09-28"
+  },
+  {
+    "id": 22,
+    "title": "Intro to Programming",
+    "description": "Discuss scope and variable lifetime",
+    "completed": true,
+    "assigned": "Bob",
+    "dueDate": "2025-09-12"
+  },
+  {
+    "id": 23,
+    "title": "React JS",
+    "description": "Create reusable custom hooks",
+    "completed": false,
+    "assigned": "Charlie",
+    "dueDate": "2025-09-29"
+  },
+  {
+    "id": 24,
+    "title": "Data Science",
+    "description": "Add support for multi-language text",
+    "completed": false,
+    "assigned": "Diana",
+    "dueDate": "2025-09-30"
+  },
+  {
+    "id": 25,
+    "title": "Intro to Programming",
+    "description": "Add quiz section for practice",
+    "completed": false,
+    "assigned": "Ethan",
+    "dueDate": "2025-09-21"
+  }
+]

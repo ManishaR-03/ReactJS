@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.form-card {
+  border-radius: 1px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 300%;
+  
+}
+
+.form-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form .ant-form-item-label > label {
+  font-weight: 600;
+  color: #34495e;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form .ant-select-selector,
+.contact-form .ant-input-number,
+.contact-form .ant-picker {
+  border-radius: 8px;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form .ant-select-focused .ant-select-selector,
+.contact-form .ant-input-number-focused,
+.contact-form .ant-picker-focused {
+  border-color: #1677ff !important;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.2);
+}
+
+button.ant-btn-primary {
+  background: linear-gradient(135deg, #1677ff, #42a5f5);
+  border: none;
+  font-weight: 600;
+}
+
+button.ant-btn-primary:hover {
+  background: linear-gradient(135deg, #0d5ed7, #1e88e5);
+}
